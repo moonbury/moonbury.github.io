@@ -21,6 +21,25 @@ h6 {
     font-weight: 700;
 }
 
+.theme-toggle-btn {
+    margin: 8px 0 8px 10px;
+    padding: 6px 12px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    color: #333;
+    background: #fff;
+    font-family: "Lato","Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    cursor: pointer;
+}
+
+.theme-toggle-btn:focus {
+    outline: 2px solid #337ab7;
+    outline-offset: 2px;
+}
+
 .topnav {
     font-size: 14px; 
 }
@@ -62,6 +81,11 @@ h6 {
 }
 
 @media(max-width:767px) {
+    .theme-toggle-btn {
+        width: calc(100% - 30px);
+        margin: 8px 15px;
+    }
+
     .intro-message {
         padding-bottom: 15%;
     }
@@ -85,11 +109,11 @@ h6 {
     }
 }
 
-.network-name {
-    text-transform: uppercase;
-    font-size: 14px;
-    font-weight: 400;
-    letter-spacing: 2px;
+.social-icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
 }
 
 .content-section-a {
@@ -103,60 +127,65 @@ h6 {
     border-bottom: 1px solid #e7e7e7;
 }
 
-.section-heading {
-    margin-bottom: 30px;
+.content-section-a .img-responsive,
+.content-section-b .img-responsive {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
 }
 
-.section-heading-spacer {
-    float: left;
-    width: 200px;
-    border-top: 3px solid #e7e7e7;
+.section-heading {
+    position: relative;
+    margin: 0 0 24px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #dce4e9;
+    color: #233b4d;
+    font-size: 30px;
+    line-height: 1.25;
+}
+
+.section-heading::after {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 64px;
+    height: 4px;
+    background-color: #337ab7;
+    content: "";
 }
 
 .banner {
-    padding: 100px 0;
-    color: #f8f8f8;
-    background: url(../img/banner-bg.jpg) no-repeat center center;
-    background-size: cover;
+    padding: 60px 0;
+    color: #333;
+    background-color: #eef4f7;
 }
 
 .banner h2 {
-    margin: 0;
-    text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+    margin: 0 0 30px;
     font-size: 3em;
 }
 
-.banner ul {
-    margin-bottom: 0;
+.banner .section-heading {
+    display: inline-block;
 }
 
-.banner-social-buttons {
-    float: right;
-    margin-top: 0;
+.contact-email {
+    display: inline-block;
+    max-width: 100%;
+    color: #337ab7;
+    font-size: 22px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
 }
 
-@media(max-width:1199px) {
-    ul.banner-social-buttons {
-        float: left;
-        margin-top: 15px;
-    }
+.contact-email:focus {
+    outline: 2px solid #337ab7;
+    outline-offset: 4px;
 }
 
 @media(max-width:767px) {
     .banner h2 {
-        margin: 0;
-        text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
         font-size: 3em;
-    }
-
-    ul.banner-social-buttons > li {
-        display: block;
-        margin-bottom: 20px;
-        padding: 0;
-    }
-
-    ul.banner-social-buttons > li:last-child {
-        margin-bottom: 0;
     }
 }
 
@@ -167,4 +196,75 @@ footer {
 
 p.copyright {
     margin: 15px 0 0;
+}
+
+html[data-theme="dark"],
+html[data-theme="dark"] body {
+    background-color: #181818;
+}
+
+html[data-theme="dark"] body {
+    color: #e5e5e5;
+}
+
+html[data-theme="dark"] .navbar-default {
+    background-color: #222;
+    border-color: #333;
+}
+
+html[data-theme="dark"] .navbar-default .navbar-brand,
+html[data-theme="dark"] .navbar-default .navbar-nav > li > a {
+    color: #f0f0f0;
+}
+
+html[data-theme="dark"] .navbar-default .navbar-nav > li > a:hover,
+html[data-theme="dark"] .navbar-default .navbar-nav > li > a:focus {
+    color: #fff;
+}
+
+html[data-theme="dark"] .theme-toggle-btn {
+    border-color: #aaa;
+    color: #f0f0f0;
+    background: #333;
+}
+
+html[data-theme="dark"] .content-section-a,
+html[data-theme="dark"] footer {
+    background-color: #181818;
+}
+
+html[data-theme="dark"] .content-section-b {
+    border-color: #333;
+    background-color: #202020;
+}
+
+html[data-theme="dark"] .banner {
+    color: #f0f0f0;
+    background-color: #202a33;
+}
+
+html[data-theme="dark"] .contact-email {
+    color: #68b7dc;
+}
+
+html[data-theme="dark"] .section-heading {
+    border-color: #454545;
+    color: #f0f0f0;
+}
+
+html[data-theme="dark"] .section-heading::after {
+    background-color: #68b7dc;
+}
+
+html[data-theme="dark"] .btn-default {
+    border-color: #555;
+    color: #f0f0f0;
+    background-color: #333;
+}
+
+html[data-theme="dark"] .btn-default:hover,
+html[data-theme="dark"] .btn-default:focus {
+    border-color: #777;
+    color: #fff;
+    background-color: #444;
 }

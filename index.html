@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
 
@@ -10,6 +10,13 @@
     <meta name="author" content="">
 
     <title>Moonbury Castle Personal Page</title>
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("theme");
+            var theme = savedTheme === "dark" ? "dark" : "light";
+            document.documentElement.setAttribute("data-theme", theme);
+        }());
+    </script>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -50,6 +57,11 @@
                     <li>
                         <a href="#contact">Contact</a>
                     </li>
+                    <li>
+                        <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Enable dark mode" aria-pressed="false">
+                            Dark mode
+                        </button>
+                    </li>
                 </ul>
             </div>
             <!-- /.navbar-collapse -->
@@ -71,10 +83,18 @@
                         <hr class="intro-divider">
                         <ul class="list-inline intro-social-buttons">
 							<li>
-                                <a href="https://www.facebook.com/moonbury" class="btn btn-default btn-lg"><i class="fa fa-facebook fa-fw"></i> <span class="network-name">facebook</span></a>
+                                <a href="https://www.facebook.com/moonbury" class="btn btn-default btn-lg" aria-label="Facebook">
+                                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                        <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.976h-1.513c-1.49 0-1.956.93-1.956 1.884v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.093 24 18.092 24 12.073z"/>
+                                    </svg>
+                                </a>
                             </li>
                             <li>
-                                <a href="https://github.com/moonbury" class="btn btn-default btn-lg"><i class="fa fa-github fa-fw"></i> <span class="network-name">Github</span></a>
+                                <a href="https://github.com/moonbury" class="btn btn-default btn-lg" aria-label="GitHub">
+                                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                        <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.48-1.34-5.48-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.13 3.17.77.84 1.23 1.91 1.23 3.22 0 4.62-2.81 5.64-5.49 5.94.43.37.81 1.1.81 2.22v3.3c0 .32.22.69.83.57A12 12 0 0 0 12 .5z"/>
+                                    </svg>
+                                </a>
                             </li>
 
                         </ul>
@@ -96,11 +116,9 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Slime Slime Slime<br></h2>
-                    <p class="lead">Dragon Quest is a special game developed by Square Enix.</p>
-					<img class="img-responsive" src="img/317_2.jpg" alt="">
+                    <h2 class="section-heading">Slime Slime Slime</h2>
+                    <p class="lead">Dragon Quest is a much-loved role-playing series from Square Enix, filled with memorable adventures and characters. The cheerful Slime has become one of gaming's most recognizable creatures and a favorite feature of this page.</p>
+
                 </div>
                 <div class="col-lg-5 col-lg-offset-2 col-sm-6">
                     <img class="img-responsive" src="img/dq25_1280x1024_1st.jpg" alt="">
@@ -119,11 +137,8 @@
 
             <div class="row">
                 <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Aya Ueto<br></h2>
-                    <p class="lead">A lovely japanese artist. You may check out my <a target="_blank" href="http://moonbury.tumblr.com/">Tumblr</a> page for more of her pictures!
-Or you can watch her CM in <a target="_blank" href="https://www.youtube.com/watch?v=glDXVM7MXhI&list=PLIvK0JXVaPzjawdB5O8lsdLBoce1UTUWD">youtube.com</a>.
+                    <h2 class="section-heading">Aya Ueto</h2>
+                    <p class="lead">Aya Ueto is a Japanese entertainer whose work and screen presence I admire. Browse more photos on my <a target="_blank" href="http://moonbury.tumblr.com/">Tumblr</a>, or watch one of her commercials on <a target="_blank" href="https://www.youtube.com/watch?v=glDXVM7MXhI&list=PLIvK0JXVaPzjawdB5O8lsdLBoce1UTUWD">YouTube</a>.
 					</p>
                 </div>
                 <div class="col-lg-5 col-sm-pull-6  col-sm-6">
@@ -143,10 +158,8 @@ Or you can watch her CM in <a target="_blank" href="https://www.youtube.com/watc
 
             <div class="row">
                 <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Coffee for everyday morning!<br></h2>
-                    <p class="lead">If you are coffee addict, please check out this <a target="_blank" href="http://thatcoffeehouse.tumblr.com">That Coffee House</a> in tumblr. You will find great pictures of coffee.</a>.</p>
+                    <h2 class="section-heading">Coffee for everyday morning!</h2>
+                    <p class="lead">A good cup of coffee makes a lovely start to the day. If you enjoy coffee as much as the photography that celebrates it, take a look at <a target="_blank" href="http://thatcoffeehouse.tumblr.com">That Coffee House</a> on Tumblr for a collection of inviting coffee images.</p>
                 </div>
                 <div class="col-lg-5 col-lg-offset-2 col-sm-6">
                     <img class="img-responsive" src="img/coffee.jpg" alt="">
@@ -165,16 +178,13 @@ Or you can watch her CM in <a target="_blank" href="https://www.youtube.com/watc
         <div class="container">
 
             <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Machine Learning is Fun!!!<br></h2>
-                    <p class="lead">If you like programming, you better like Machine Learning too. Check out the Machine Learning course by Andrew Ng in <a target="_blank" href="https://www.coursera.org/learn/machine-learning/home">Coursera.org</a>!
-<img class="img-responsive" src="img/figure_1.png" alt="">
-					</p>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
+                <div class="col-lg-5 col-lg-offset-1 col-sm-6">
                     <img class="img-responsive" src="img/machinelearning.jpg" alt="">
+                </div>
+                <div class="col-lg-5 col-sm-6">
+                    <h2 class="section-heading">Machine Learning is Fun!!!</h2>
+                    <p class="lead">Machine learning brings programming, data, and problem-solving together to uncover patterns and make useful predictions. If you want to explore the field, start with Andrew Ng's <a target="_blank" href="https://www.coursera.org/learn/machine-learning/home">Machine Learning course on Coursera</a>. The illustration below offers a small glimpse into the ideas behind this fascinating subject.
+					</p>
                 </div>
             </div>
 
@@ -190,11 +200,8 @@ Or you can watch her CM in <a target="_blank" href="https://www.youtube.com/watc
 
             <div class="row">
                 <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Geology is about Planet Earth<br></h2>
-                    <p class="lead">Hope to get some knowledge on this subject. Rock Cycle, Earthquakes and Volcanos. 
-			    Wow! I love it.</p>
+                    <h2 class="section-heading">Geology is about Planet Earth</h2>
+                    <p class="lead">Geology reveals how our planet is continually shaped and reshaped. From the rock cycle to earthquakes and volcanoes, it connects the forces beneath our feet with the landscapes around us and leaves plenty more to discover.</p>
                 </div>
                 <div class="col-lg-5 col-lg-offset-2 col-sm-6">
                     <img class="img-responsive" src="img/complexshoreline.jpg" alt="">
@@ -209,24 +216,15 @@ Or you can watch her CM in <a target="_blank" href="https://www.youtube.com/watc
 
 	<a  name="contact"></a>
     <div class="banner">
-
         <div class="container">
-
             <div class="row">
-                <div class="col-lg-6">
-                    <h2>Contact</h2>
-                </div>
-                <div class="col-lg-6">
-                    <ul class="list-inline banner-social-buttons">
-                        <li>moonbury@hotmail.com
-                        </li>
-                    </ul>
+	            <div class="col-lg-12 text-center">
+	                <h2 class="section-heading">Contact</h2>
+	                <p class="lead">Have a question or just want to say hello? Send me a message using the email link below.</p>
+	                <a class="contact-email" href="mailto:moonbury@hotmail.com">moonbury@hotmail.com</a>
                 </div>
             </div>
-
         </div>
-
-
     </div>
 
     <!-- /.banner -->
@@ -256,6 +254,28 @@ Or you can watch her CM in <a target="_blank" href="https://www.youtube.com/watc
 
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
+    <script>
+        (function () {
+            var toggle = document.getElementById("theme-toggle");
+            var root = document.documentElement;
+
+            function applyTheme(theme) {
+                var isDark = theme === "dark";
+                root.setAttribute("data-theme", theme);
+                toggle.textContent = isDark ? "Light mode" : "Dark mode";
+                toggle.setAttribute("aria-label", isDark ? "Disable dark mode" : "Enable dark mode");
+                toggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+            }
+
+            applyTheme(root.getAttribute("data-theme") || "light");
+
+            toggle.addEventListener("click", function () {
+                var theme = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+                localStorage.setItem("theme", theme);
+                applyTheme(theme);
+            });
+        }());
+    </script>
 
 </body>
 
