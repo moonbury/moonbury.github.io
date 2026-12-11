@@ -17,17 +17,21 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: "Lato","Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-family: "Nunito","Lato","Helvetica Neue",Helvetica,Arial,sans-serif;
     font-weight: 700;
+}
+
+body {
+    color: #4a4050;
 }
 
 .theme-toggle-btn {
     margin: 8px 0 8px 10px;
     padding: 6px 12px;
-    border: 1px solid #777;
-    border-radius: 4px;
-    color: #333;
-    background: #fff;
+    border: 1px solid #ff8c73;
+    border-radius: 999px;
+    color: #6b3550;
+    background: #fff8ef;
     font-family: "Lato","Helvetica Neue",Helvetica,Arial,sans-serif;
     font-size: 14px;
     font-weight: 400;
@@ -36,7 +40,7 @@ h6 {
 }
 
 .theme-toggle-btn:focus {
-    outline: 2px solid #337ab7;
+    outline: 2px solid #ff8c73;
     outline-offset: 2px;
 }
 
@@ -44,22 +48,37 @@ h6 {
     height: 34px;
     margin: 8px 0 8px 10px;
     padding: 6px 24px 6px 10px;
-    border: 1px solid #777;
-    border-radius: 4px;
-    color: #333;
-    background: #fff;
+    border: 1px solid #f2a65a;
+    border-radius: 999px;
+    color: #6b3550;
+    background: #fff8ef;
     font-family: "Lato","Helvetica Neue",Helvetica,Arial,sans-serif;
     font-size: 14px;
     cursor: pointer;
 }
 
 .language-select:focus {
-    outline: 2px solid #337ab7;
+    outline: 2px solid #f2a65a;
     outline-offset: 2px;
 }
 
 .topnav {
-    font-size: 14px; 
+    font-size: 14px;
+}
+
+.navbar-default {
+    border-bottom: 3px solid #ef5b22;
+    background: rgba(255, 235, 184, 0.96);
+}
+
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a {
+    color: #7a3e24;
+}
+
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-nav > li > a:hover {
+    color: #0077b6;
 }
 
 .lead {
@@ -71,7 +90,7 @@ h6 {
     padding-top: 50px; /* If you're making other pages, make sure there is 50px of padding to make sure the navbar doesn't overlap content! */
     padding-bottom: 50px;
     text-align: center;
-    color: #f8f8f8;
+    color: #fffaf2;
     background: url(../img/intro-bg.jpg) no-repeat center center;
     background-size: cover;
 }
@@ -84,18 +103,19 @@ h6 {
 
 .intro-message > h1 {
     margin: 0;
-    text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+    text-shadow: 2px 2px 8px rgba(68, 48, 38, 0.42);
     font-size: 5em;
 }
 
 .intro-divider {
     width: 400px;
-    border-top: 1px solid #f8f8f8;
-    border-bottom: 1px solid rgba(0,0,0,0.2);
+    border-top: 3px solid #ffdda1;
+    border-bottom: 0;
+    box-shadow: 0 2px 8px rgba(255, 221, 161, 0.35);
 }
 
 .intro-message > h3 {
-    text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+    text-shadow: 2px 2px 8px rgba(68, 48, 38, 0.42);
 }
 
 @media(max-width:767px) {
@@ -139,15 +159,29 @@ h6 {
     fill: currentColor;
 }
 
+.content-section-a a,
+.content-section-b a,
+.banner a {
+    color: #0077b6;
+    font-weight: 700;
+}
+
+.content-section-a a:hover,
+.content-section-b a:hover,
+.banner a:hover {
+    color: #ef5b22;
+}
+
 .content-section-a {
     padding: 50px 0;
-    background-color: #f8f8f8;
+    background-color: #fff9e8;
 }
 
 .content-section-b {
     padding: 50px 0;
-    border-top: 1px solid #e7e7e7;
-    border-bottom: 1px solid #e7e7e7;
+    border-top: 1px solid #f7bfdc;
+    border-bottom: 1px solid #f7bfdc;
+    background-color: #fff1f8;
 }
 
 .content-section-a .img-responsive,
@@ -244,8 +278,8 @@ h6 {
     position: relative;
     margin: 0 0 24px;
     padding-bottom: 14px;
-    border-bottom: 2px solid #dce4e9;
-    color: #233b4d;
+    border-bottom: 2px solid #bfe8fb;
+    color: #244b70;
     font-size: 30px;
     line-height: 1.25;
 }
@@ -256,7 +290,7 @@ h6 {
     left: 0;
     width: 64px;
     height: 4px;
-    background-color: #337ab7;
+    background: linear-gradient(90deg, #ef5b22, #2eade8);
     content: "";
 }
 
@@ -276,8 +310,8 @@ h6 {
 
 .banner {
     padding: 60px 0;
-    color: #333;
-    background-color: #eef4f7;
+    color: #6b3d18;
+    background-color: #ffe4b3;
 }
 
 .banner h2 {
@@ -292,14 +326,14 @@ h6 {
 .contact-email {
     display: inline-block;
     max-width: 100%;
-    color: #337ab7;
+    color: #0077b6;
     font-size: 22px;
     font-weight: 700;
     overflow-wrap: anywhere;
 }
 
 .contact-email:focus {
-    outline: 2px solid #337ab7;
+    outline: 2px solid #0077b6;
     outline-offset: 4px;
 }
 
@@ -311,7 +345,7 @@ h6 {
 
 footer {
     padding: 50px 0;
-    background-color: #f8f8f8;
+    background-color: #fff9e8;
 }
 
 p.copyright {
@@ -328,8 +362,8 @@ html[data-theme="dark"] body {
 }
 
 html[data-theme="dark"] .navbar-default {
-    background-color: #222;
-    border-color: #333;
+    background-color: #2a2030;
+    border-color: #4a3750;
 }
 
 html[data-theme="dark"] .navbar-default .navbar-brand,
@@ -343,25 +377,25 @@ html[data-theme="dark"] .navbar-default .navbar-nav > li > a:focus {
 }
 
 html[data-theme="dark"] .theme-toggle-btn {
-    border-color: #aaa;
-    color: #f0f0f0;
-    background: #333;
+    border-color: #ffad91;
+    color: #ffe1d6;
+    background: #49364f;
 }
 
 html[data-theme="dark"] .language-select {
-    border-color: #aaa;
-    color: #f0f0f0;
-    background: #333;
+    border-color: #eabf70;
+    color: #ffe9bd;
+    background: #49364f;
 }
 
 html[data-theme="dark"] .content-section-a,
 html[data-theme="dark"] footer {
-    background-color: #181818;
+    background-color: #201925;
 }
 
 html[data-theme="dark"] .content-section-b {
-    border-color: #333;
-    background-color: #202020;
+    border-color: #4a3750;
+    background-color: #2a2030;
 }
 
 html[data-theme="dark"] .content-section-a .img-responsive,
@@ -370,21 +404,21 @@ html[data-theme="dark"] .content-section-b .img-responsive {
 }
 
 html[data-theme="dark"] .banner {
-    color: #f0f0f0;
-    background-color: #202a33;
+    color: #ffe9bd;
+    background: linear-gradient(135deg, #49364f, #70465a);
 }
 
 html[data-theme="dark"] .contact-email {
-    color: #68b7dc;
+    color: #ffb48f;
 }
 
 html[data-theme="dark"] .section-heading {
-    border-color: #454545;
-    color: #f0f0f0;
+    border-color: #6a4e71;
+    color: #ffe9d6;
 }
 
 html[data-theme="dark"] .section-heading::after {
-    background-color: #68b7dc;
+    background: linear-gradient(90deg, #ff9e80, #f3c969);
 }
 
 html[data-theme="dark"] .btn-default {
