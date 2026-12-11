@@ -155,6 +155,85 @@ h6 {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+    transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.content-section-a .img-responsive:hover,
+.content-section-b .img-responsive:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 42px rgba(0, 0, 0, 0.34);
+}
+
+.content-section-a .row,
+.content-section-b .row {
+    display: flex;
+    align-items: center;
+}
+
+.section-gallery {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+}
+
+.section-gallery-track {
+    display: flex;
+    width: 600%;
+    height: 100%;
+    animation: gallery-scroll-right 36s linear infinite;
+}
+
+.section-gallery:hover .section-gallery-track {
+    animation-play-state: paused;
+}
+
+.gallery-frame {
+    width: 16.666666%;
+    height: 100%;
+    flex: 0 0 16.666666%;
+    padding: 0;
+}
+
+.gallery-frame .img-responsive {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+@keyframes gallery-scroll-right {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@media(max-width:767px) {
+    .content-section-a .row,
+    .content-section-b .row {
+        display: block;
+    }
+
+    .content-section-a .img-responsive,
+    .content-section-b .img-responsive {
+        margin-bottom: 24px;
+    }
+
+    .section-gallery {
+        margin-bottom: 24px;
+    }
+
+    .gallery-frame .img-responsive {
+        margin-bottom: 0;
+    }
 }
 
 .section-heading {
@@ -265,6 +344,11 @@ html[data-theme="dark"] footer {
 html[data-theme="dark"] .content-section-b {
     border-color: #333;
     background-color: #202020;
+}
+
+html[data-theme="dark"] .content-section-a .img-responsive,
+html[data-theme="dark"] .content-section-b .img-responsive {
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.62);
 }
 
 html[data-theme="dark"] .banner {

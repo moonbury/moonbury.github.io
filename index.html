@@ -59,6 +59,7 @@
                             <option value="en">English</option>
                             <option value="ja">日本語</option>
                             <option value="zh-Hant">繁體中文</option>
+                            <option value="zh-Hans">简体中文</option>
                         </select>
                     </li>
                     <li>
@@ -87,14 +88,14 @@
                         <hr class="intro-divider">
                         <ul class="list-inline intro-social-buttons">
 							<li>
-                                <a href="https://www.facebook.com/moonbury" class="btn btn-default btn-lg" aria-label="Facebook" data-i18n-aria="facebook">
+                                <a href="https://www.facebook.com/moonbury" class="btn btn-default btn-lg" aria-label="Facebook" data-i18n-aria="facebook" target="_blank" rel="noopener noreferrer">
                                     <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                         <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.976h-1.513c-1.49 0-1.956.93-1.956 1.884v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.093 24 18.092 24 12.073z"/>
                                     </svg>
                                 </a>
                             </li>
                             <li>
-                                <a href="https://github.com/moonbury" class="btn btn-default btn-lg" aria-label="GitHub" data-i18n-aria="github">
+                                <a href="https://github.com/moonbury" class="btn btn-default btn-lg" aria-label="GitHub" data-i18n-aria="github" target="_blank" rel="noopener noreferrer">
                                     <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                         <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.48-1.34-5.48-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.13 3.17.77.84 1.23 1.91 1.23 3.22 0 4.62-2.81 5.64-5.49 5.94.43.37.81 1.1.81 2.22v3.3c0 .32.22.69.83.57A12 12 0 0 0 12 .5z"/>
                                     </svg>
@@ -115,17 +116,26 @@
     <!-- Page Content -->
 
 	<a  name="services"></a>
-    <div class="content-section-a">
+    <div id="content-sections">
+    <div class="content-section-a" data-random-section>
 
         <div class="container">
             <div class="row">
                 <div class="col-lg-5 col-sm-6">
-                    <h2 class="section-heading" data-i18n="slimeTitle">Slime Slime Slime</h2>
-                    <p class="lead" data-i18n="slimeText">Dragon Quest is a much-loved role-playing series from Square Enix, filled with memorable adventures and characters. The cheerful Slime has become one of gaming's most recognizable creatures and a favorite feature of this page.</p>
-
+                    <div class="section-gallery" aria-label="Dragon Quest image gallery">
+                        <div class="section-gallery-track">
+                            <div class="gallery-frame"><img class="img-responsive" src="img/dragonquest1.jpg" alt="Dragon Quest Slime illustration"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/dragonquest2.jpg" alt="Dragon Quest VII Reimagined"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/dragonquest3.jpg" alt="Dragon Quest III HD-2D Remake"></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/dragonquest1.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/dragonquest2.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/dragonquest3.jpg" alt=""></div>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-                    <img class="img-responsive" src="img/dq25_1280x1024_1st.jpg" alt="">
+                    <h2 class="section-heading" data-i18n="slimeTitle">Slime Slime Slime</h2>
+                    <p class="lead"><span data-i18n="slimeIntro">Dragon Quest is a much-loved role-playing series from Square Enix, known for memorable adventures, turn-based battles, charming towns, and enduring characters. The cheerful Slime is one of gaming's most recognizable mascots, appearing across the series in every shape of quest. </span><a target="_blank" rel="noopener noreferrer" href="https://www.dragonquest.com/"><span data-i18n="slimeLink">Visit the official Dragon Quest website</span></a><span data-i18n="slimeEnd"> to explore the series.</span></p>
                 </div>
             </div>
 
@@ -135,17 +145,26 @@
     </div>
     <!-- /.content-section-a -->
 
-    <div class="content-section-b">
+    <div class="content-section-b" data-random-section>
 
         <div class="container">
 
             <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <h2 class="section-heading" data-i18n="ayaTitle">Aya Ueto</h2>
-                    <p class="lead"><span data-i18n="ayaIntro">Aya Ueto is a Japanese entertainer whose work and screen presence I admire. Browse more photos on my </span><a target="_blank" href="http://moonbury.tumblr.com/"><span data-i18n="tumblr">Tumblr</span></a><span data-i18n="ayaMiddle">, or watch one of her commercials on </span><a target="_blank" href="https://www.youtube.com/watch?v=glDXVM7MXhI&amp;list=PLIvK0JXVaPzjawdB5O8lsdLBoce1UTUWD"><span data-i18n="youtube">YouTube</span></a><span data-i18n="ayaEnd">.</span></p>
+                <div class="col-lg-5 col-sm-6">
+                    <div class="section-gallery" aria-label="DevFest image gallery">
+                        <div class="section-gallery-track">
+                            <div class="gallery-frame"><img class="img-responsive" src="img/devfest1.jpg" alt="DevFest 2026 Google Developer Groups illustration"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/devfest2.png" alt="DevFest technical content"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/devfest3.png" alt="DevFest community connections"></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/devfest1.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/devfest2.png" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/devfest3.png" alt=""></div>
+                        </div>
+                    </div>
                 </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive" src="img/ayaueto.jpg" alt="">
+                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
+                    <h2 class="section-heading" data-i18n="devfestTitle">Google Developer Community</h2>
+                    <p class="lead"><span data-i18n="devfestIntro">I joined DevFest 2026, the community-driven technology conference for developers and technology enthusiasts. The event offered practical talks, hands-on workshops, demonstrations of Google technologies, and useful conversations with builders from the local community. </span><a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/community/devfest"><span data-i18n="devfestLink">Explore DevFest</span></a><span data-i18n="devfestEnd">.</span></p>
                 </div>
             </div>
 
@@ -155,17 +174,55 @@
     </div>
     <!-- /.content-section-b -->
 
-    <div class="content-section-a">
+    <div class="content-section-b" data-random-section>
 
         <div class="container">
 
             <div class="row">
                 <div class="col-lg-5 col-sm-6">
-                    <h2 class="section-heading" data-i18n="coffeeTitle">Coffee for everyday morning!</h2>
-                    <p class="lead"><span data-i18n="coffeeIntro">A good cup of coffee makes a lovely start to the day. If you enjoy coffee as much as the photography that celebrates it, take a look at </span><a target="_blank" href="http://thatcoffeehouse.tumblr.com"><span data-i18n="coffeeLink">That Coffee House</span></a><span data-i18n="coffeeEnd"> on Tumblr for a collection of inviting coffee images.</span></p>
+                    <div class="section-gallery" aria-label="Aya Ueto image gallery">
+                        <div class="section-gallery-track">
+                            <div class="gallery-frame"><img class="img-responsive" src="img/ayaueto1.jpg" alt="Aya Ueto"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/ayaueto2.jpg" alt="Aya Ueto portrait"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/ayaueto3.jpg" alt="Aya Ueto portrait"></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/ayaueto1.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/ayaueto2.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/ayaueto3.jpg" alt=""></div>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-                    <img class="img-responsive" src="img/coffee.jpg" alt="">
+                    <h2 class="section-heading" data-i18n="ayaTitle">Aya Ueto</h2>
+                    <p class="lead"><span data-i18n="ayaIntro">Aya Ueto is a Japanese actress and entertainer whose work spans television, film, and music. I admire her expressive screen presence and the variety of roles throughout her career. Browse more photos on my </span><a target="_blank" rel="noopener noreferrer" href="https://moonbury.tumblr.com/"><span data-i18n="tumblr">Tumblr</span></a><span data-i18n="ayaMiddle">, or watch one of her commercials on </span><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=glDXVM7MXhI&amp;list=PLIvK0JXVaPzjawdB5O8lsdLBoce1UTUWD"><span data-i18n="youtube">YouTube</span></a><span data-i18n="ayaEnd">.</span></p>
+                </div>
+            </div>
+
+        </div>
+        <!-- /.container -->
+
+    </div>
+    <!-- /.content-section-b -->
+
+    <div class="content-section-a" data-random-section>
+
+        <div class="container">
+
+            <div class="row">
+                <div class="col-lg-5 col-sm-6">
+                    <div class="section-gallery" aria-label="Coffee image gallery">
+                        <div class="section-gallery-track">
+                            <div class="gallery-frame"><img class="img-responsive" src="img/coffee1.jpg" alt="Coffee photography"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/coffee2.jpg" alt="Coffee image from That Coffee House"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/coffee3.jpg" alt="Coffee image from That Coffee House"></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/coffee1.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/coffee2.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/coffee3.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
+                    <h2 class="section-heading" data-i18n="coffeeTitle">Coffee for everyday morning!</h2>
+                    <p class="lead"><span data-i18n="coffeeIntro">A good cup of coffee makes a lovely start to the day. Beyond the aroma and flavour, coffee culture brings together thoughtful preparation, neighbourhood cafes, and the pleasure of sharing a quiet moment. Explore more inviting coffee photography at </span><a target="_blank" rel="noopener noreferrer" href="https://thatcoffeehouse.tumblr.com"><span data-i18n="coffeeLink">That Coffee House</span></a><span data-i18n="coffeeEnd"> on Tumblr.</span></p>
                 </div>
             </div>
 
@@ -176,17 +233,26 @@
     <!-- /.content-section-a -->
 
 
-	<div class="content-section-b">
+	<div class="content-section-b" data-random-section>
 
         <div class="container">
 
             <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-6">
-                    <img class="img-responsive" src="img/machinelearning.jpg" alt="">
-                </div>
                 <div class="col-lg-5 col-sm-6">
+                    <div class="section-gallery" aria-label="Machine learning image gallery">
+                        <div class="section-gallery-track">
+                            <div class="gallery-frame"><img class="img-responsive" src="img/machinelearning1.png" alt="Machine learning illustration"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/machinelearning2.png" alt="scikit-learn classifier comparison"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/machinelearning3.png" alt="scikit-learn clustering example"></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/machinelearning1.png" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/machinelearning2.png" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/machinelearning3.png" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
                     <h2 class="section-heading" data-i18n="machineTitle">Machine Learning is Fun!!!</h2>
-                    <p class="lead"><span data-i18n="machineIntro">Machine learning brings programming, data, and problem-solving together to uncover patterns and make useful predictions. If you want to explore the field, start with Andrew Ng's </span><a target="_blank" href="https://www.coursera.org/learn/machine-learning/home"><span data-i18n="machineCourse">Machine Learning course on Coursera</span></a><span data-i18n="machineEnd">. The illustration offers a small glimpse into the ideas behind this fascinating subject.</span>
+                    <p class="lead"><span data-i18n="machineIntro">Machine learning connects programming, mathematics, data, and practical problem-solving to discover patterns and make useful predictions. It includes supervised and unsupervised methods, neural networks, and responsible evaluation of real-world systems. If you want to explore the field, start with Andrew Ng's </span><a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/learn/machine-learning"><span data-i18n="machineCourse">Machine Learning course on Coursera</span></a><span data-i18n="machineMiddle">, and practice with </span><a target="_blank" rel="noopener noreferrer" href="https://scikit-learn.org/"><span data-i18n="machineLibrary">scikit-learn</span></a><span data-i18n="machineEnd"> for practical Python examples and tools.</span>
 					</p>
                 </div>
             </div>
@@ -197,17 +263,26 @@
     </div>
     <!-- /.content-section-b -->
 
-	 <div class="content-section-a">
+	 <div class="content-section-a" data-random-section>
 
         <div class="container">
 
             <div class="row">
                 <div class="col-lg-5 col-sm-6">
-                    <h2 class="section-heading" data-i18n="geologyTitle">Geology is about Planet Earth</h2>
-                    <p class="lead" data-i18n="geologyText">Geology reveals how our planet is continually shaped and reshaped. From the rock cycle to earthquakes and volcanoes, it connects the forces beneath our feet with the landscapes around us and leaves plenty more to discover.</p>
+                    <div class="section-gallery" aria-label="Geology image gallery">
+                        <div class="section-gallery-track">
+                            <div class="gallery-frame"><img class="img-responsive" src="img/geology1.jpg" alt="Aerial view of an earth formation"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/geology2.jpg" alt="Earth and shoreline geology"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/geology3.jpg" alt="Shoreline geology"></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/geology1.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/geology2.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/geology3.jpg" alt=""></div>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-                    <img class="img-responsive" src="img/complexshoreline.jpg" alt="">
+                    <h2 class="section-heading" data-i18n="geologyTitle">Geology is about Planet Earth</h2>
+                    <p class="lead"><span data-i18n="geologyIntro">Geology reveals how our planet is continually shaped and reshaped. The rock cycle, plate tectonics, earthquakes, volcanoes, fossils, and erosion connect processes beneath our feet with the landscapes we see every day. </span><a target="_blank" rel="noopener noreferrer" href="https://www.usgs.gov/"><span data-i18n="geologyLink">Explore geology resources from the U.S. Geological Survey</span></a><span data-i18n="geologyEnd"> for maps, data, and scientific information.</span></p>
                 </div>
             </div>
 
@@ -217,6 +292,36 @@
     </div>
     <!-- /.content-section-a -->
 
+    <div class="content-section-b" data-random-section>
+
+        <div class="container">
+
+            <div class="row">
+                <div class="col-lg-5 col-sm-6">
+                    <div class="section-gallery" aria-label="Iaido image gallery">
+                        <div class="section-gallery-track">
+                            <div class="gallery-frame"><img class="img-responsive" src="img/iaido1.jpg" alt="Iaido sword and training equipment"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/iaido2.jpg" alt="Iaido sword scabbard and cord"></div>
+                            <div class="gallery-frame"><img class="img-responsive" src="img/iaido3.jpg" alt="Traditional iaido cord braid"></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/iaido1.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/iaido2.jpg" alt=""></div>
+                            <div class="gallery-frame" aria-hidden="true"><img class="img-responsive" src="img/iaido3.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
+                    <h2 class="section-heading" data-i18n="iaidoTitle">Iaido</h2>
+                    <p class="lead"><span data-i18n="iaidoIntro">I am a member of the Hong Kong Shigakkai, where we train in traditional Japanese iaido: coordinated drawing, cutting, resheathing, and mindful movement. I practice regularly, learn the etiquette and discipline of the art, and take part in the club's training and exchange activities. </span><a target="_blank" rel="noopener noreferrer" href="https://www.hk-iaido.com"><span data-i18n="iaidoLink">Visit the Hong Kong Shigakkai website</span></a><span data-i18n="iaidoEnd"> to learn more about our club.</span></p>
+                </div>
+            </div>
+
+        </div>
+        <!-- /.container -->
+
+    </div>
+    <!-- /.content-section-b -->
+
+    </div>
 	<a  name="contact"></a>
     <div class="banner">
         <div class="container">
@@ -278,7 +383,9 @@
                     heroTitle: "Moonbury Castle",
                     tagline: "My Personal Bootstrap Page",
                     slimeTitle: "Slime Slime Slime",
-                    slimeText: "Dragon Quest is a much-loved role-playing series from Square Enix, filled with memorable adventures and characters. The cheerful Slime has become one of gaming's most recognizable creatures and a favorite feature of this page.",
+                    slimeIntro: "Dragon Quest is a much-loved role-playing series from Square Enix, known for memorable adventures, turn-based battles, charming towns, and enduring characters. The cheerful Slime is one of gaming's most recognizable mascots, appearing across the series in every shape of quest. ",
+                    slimeLink: "Visit the official Dragon Quest website",
+                    slimeEnd: " to explore the series.",
                     ayaTitle: "Aya Ueto",
                     ayaIntro: "Aya Ueto is a Japanese entertainer whose work and screen presence I admire. Browse more photos on my ",
                     tumblr: "Tumblr",
@@ -290,11 +397,23 @@
                     coffeeLink: "That Coffee House",
                     coffeeEnd: " on Tumblr for a collection of inviting coffee images.",
                     machineTitle: "Machine Learning is Fun!!!",
-                    machineIntro: "Machine learning brings programming, data, and problem-solving together to uncover patterns and make useful predictions. If you want to explore the field, start with Andrew Ng's ",
+                    machineIntro: "Machine learning connects programming, mathematics, data, and practical problem-solving to discover patterns and make useful predictions. It includes supervised and unsupervised methods, neural networks, and responsible evaluation of real-world systems. If you want to explore the field, start with Andrew Ng's ",
                     machineCourse: "Machine Learning course on Coursera",
-                    machineEnd: ". The illustration offers a small glimpse into the ideas behind this fascinating subject.",
+                    machineMiddle: ", and practice with ",
+                    machineLibrary: "scikit-learn",
+                    machineEnd: " for practical Python examples and tools.",
                     geologyTitle: "Geology is about Planet Earth",
-                    geologyText: "Geology reveals how our planet is continually shaped and reshaped. From the rock cycle to earthquakes and volcanoes, it connects the forces beneath our feet with the landscapes around us and leaves plenty more to discover.",
+                    geologyIntro: "Geology reveals how our planet is continually shaped and reshaped. The rock cycle, plate tectonics, earthquakes, volcanoes, fossils, and erosion connect processes beneath our feet with the landscapes we see every day. ",
+                    geologyLink: "Explore geology resources from the U.S. Geological Survey",
+                    geologyEnd: " for maps, data, and scientific information.",
+                    iaidoTitle: "Iaido",
+                    iaidoIntro: "I am a member of the Hong Kong Shigakkai, where we train in traditional Japanese iaido: coordinated drawing, cutting, resheathing, and mindful movement. I practice regularly and take part in the club's training and exchange activities. ",
+                    iaidoLink: "Visit the Hong Kong Shigakkai website",
+                    iaidoEnd: " to learn more about our club.",
+                    devfestTitle: "Google Developer Community",
+                    devfestIntro: "I joined DevFest 2026, the community-driven technology conference for developers and technology enthusiasts. The event offered practical talks, hands-on workshops, demonstrations of Google technologies, and useful conversations with builders from the local community. ",
+                    devfestLink: "Explore DevFest",
+                    devfestEnd: ".",
                     contactTitle: "Contact",
                     contactText: "Have a question or just want to say hello? Send me a message using the email link below.",
                     home: "Home",
@@ -314,7 +433,9 @@
                     heroTitle: "ムーンベリー城",
                     tagline: "個人のウェブページ",
                     slimeTitle: "スライム、スライム、スライム",
-                    slimeText: "ドラゴンクエストは、スクウェア・エニックスが手がける人気のロールプレイングゲームシリーズです。心に残る冒険やキャラクターが登場し、愛らしいスライムはゲームを代表する存在として、このページでもお気に入りのテーマです。",
+                    slimeIntro: "ドラゴンクエストは、ターン制バトル、個性豊かな町、忘れがたい冒険と仲間が魅力のスクウェア・エニックス作品です。愛らしいスライムはシリーズを代表する存在で、友好的な仲間にも、手強い敵にも姿を変えて登場します。",
+                    slimeLink: "ドラゴンクエスト公式サイトを見る",
+                    slimeEnd: "でシリーズを詳しく知ることができます。",
                     ayaTitle: "上戸彩",
                     ayaIntro: "上戸彩さんは、出演作品や画面での存在感が魅力的な日本のエンターテイナーです。写真は",
                     tumblr: "Tumblr",
@@ -328,13 +449,75 @@
                     machineTitle: "機械学習は楽しい！",
                     machineIntro: "機械学習は、プログラミング、データ、問題解決を組み合わせて、パターンを見つけたり、有用な予測を行ったりする分野です。学んでみたい方は、Andrew Ng 氏の",
                     machineCourse: "Courseraの機械学習コース",
-                    machineEnd: "から始めてみましょう。この画像から、興味深い機械学習の考え方に少し触れてみてください。",
+                    machineMiddle: "から始め、",
+                    machineLibrary: "scikit-learn",
+                    machineEnd: "で実践的な Python の例やツールを使って学習しましょう。",
                     geologyTitle: "地球を探る地質学",
-                    geologyText: "地質学を学ぶと、地球がどのように形づくられ、変化し続けているかが見えてきます。岩石の循環から地震や火山まで、足元の力と周囲の風景とのつながりを知ることができ、さらに多くの発見へと誘ってくれます。",
+                    geologyIntro: "地質学は、地球がどのように形づくられ、変化し続けているかを示します。岩石の循環、プレートテクトニクス、地震、火山、化石、侵食は、足元の過程と日々目にする風景を結びます。",
+                    geologyLink: "アメリカ地質調査所の地質学資料を見る",
+                    geologyEnd: "では、地図、データ、科学情報を確認できます。",
+                    iaidoTitle: "居合道",
+                    iaidoIntro: "私は香港志學會の会員で、日本伝統の居合道を稽古しています。刀を引き、構え、静かに動き、元の状態に納める所作と礼法を学び、定期稽古や交流活動にも参加しています。",
+                    iaidoLink: "香港志學會のウェブサイトを見る",
+                    iaidoEnd: "で、本会の詳細をご確認ください。",
+                    devfestTitle: "Google Developer Community",
+                    devfestIntro: "私は DevFest 2026 に参加しました。実践的な講演、ハンズオンワークショップ、Google 技術のデモを通じ、地域の開発者コミュニティと考えを交わす貴重な機会でした。",
+                    devfestLink: "DevFest を見る",
+                    devfestEnd: "。",
                     contactTitle: "お問い合わせ",
                     contactText: "ご質問やご挨拶など、お気軽にメールでご連絡ください。",
                     home: "ホーム",
                     copyright: "Copyright © moonbury castle 2016. 無断転載を禁じます"
+                },
+                "zh-Hans": {
+                    pageTitle: "Moonbury Castle 个人网页",
+                    brand: "Moonbury Castle 个人网页",
+                    selectLanguage: "选择语言",
+                    toggleNavigation: "切换导航栏",
+                    darkMode: "深色模式",
+                    lightMode: "浅色模式",
+                    enableDarkMode: "启用深色模式",
+                    disableDarkMode: "停用深色模式",
+                    facebook: "Facebook 专页",
+                    github: "GitHub 个人资料",
+                    heroTitle: "Moonbury Castle",
+                    tagline: "个人 Bootstrap 网页",
+                    slimeTitle: "史莱姆、史莱姆、史莱姆",
+                    slimeIntro: "《勇者斗恶龙》是史克威尔艾尼克斯广受欢迎的角色扮演游戏系列，以回合制战斗、迷人的城镇、难忘的冒险与持久的角色著称。活泼可爱的史莱姆跨越多个作品，既是友好的伙伴，也可能成为强大的敌人。",
+                    slimeLink: "访问勇者斗恶龙官方网站",
+                    slimeEnd: "，探索整个系列。",
+                    ayaTitle: "上户彩",
+                    ayaIntro: "上户彩是我很欣赏的日本艺人，她的作品和荧幕魅力令人印象深刻。更多照片可浏览我的",
+                    tumblr: "Tumblr",
+                    ayaMiddle: "；也可以在",
+                    youtube: "YouTube",
+                    ayaEnd: "观看她的广告。",
+                    coffeeTitle: "每天早上的咖啡！",
+                    coffeeIntro: "一杯香浓的咖啡，为美好的一天揭开序幕。如果你也喜欢咖啡和相关摄影，不妨看看",
+                    coffeeLink: "That Coffee House",
+                    coffeeEnd: "的 Tumblr 网页，欣赏一系列令人垂涎的咖啡照片。",
+                    machineTitle: "机器学习真有趣！",
+                    machineIntro: "机器学习结合编程、数据与解题能力，从中找出模式并作出实用预测。想认识这个领域，可以从 Andrew Ng 的",
+                    machineCourse: "Coursera 机器学习课程",
+                    machineMiddle: "开始，并使用 ",
+                    machineLibrary: "scikit-learn",
+                    machineEnd: "学习实用的 Python 示例与工具。",
+                    geologyTitle: "地质学探索地球",
+                    geologyIntro: "地质学让我们了解地球如何不断形成与变化。岩石循环、板块构造、地震、火山、化石与侵蚀，将脚下的地质过程与我们每天看到的自然景观联系起来。",
+                    geologyLink: "浏览美国地质调查局的地质资源",
+                    geologyEnd: "，查看地图、数据与科学资料。",
+                    iaidoTitle: "居合道",
+                    iaidoIntro: "我是香港志学会的会员，修习日本传统居合道，包括拔刀、斩击、收刀与细致的礼法动作。我定期参加训练，也参与本会的交流活动。",
+                    iaidoLink: "浏览香港志学会网站",
+                    iaidoEnd: "，了解更多本会资料。",
+                    devfestTitle: "Google 开发者社区",
+                    devfestIntro: "我参加了 DevFest 2026，这是由社区主办、面向开发者与科技爱好者的技术活动。我通过实用讲座、实践工作坊和 Google 技术演示学习新知识，并与本地开发者交流。",
+                    devfestLink: "浏览 DevFest",
+                    devfestEnd: "。",
+                    contactTitle: "联系我",
+                    contactText: "有任何问题，或想打声招呼？欢迎通过下方邮箱链接留言。",
+                    home: "首页",
+                    copyright: "版权所有 © moonbury castle 2016。保留所有权利。"
                 },
                 "zh-Hant": {
                     pageTitle: "Moonbury Castle 個人網頁",
@@ -350,7 +533,9 @@
                     heroTitle: "Moonbury Castle",
                     tagline: "個人 Bootstrap 網頁",
                     slimeTitle: "史萊姆、史萊姆、史萊姆",
-                    slimeText: "《勇者鬥惡龍》是史克威爾艾尼克斯廣受歡迎的角色扮演遊戲系列，充滿令人難忘的冒險與角色。活潑可愛的史萊姆已成為遊戲界最具代表性的角色之一，也是本頁最受喜愛的主題。",
+                    slimeIntro: "《勇者鬥惡龍》是史克威爾艾尼克斯廣受歡迎的角色扮演遊戲系列，以回合制戰鬥、迷人的城鎮、難忘的冒險與持久的角色著稱。活潑可愛的史萊姆橫跨多個作品，既是友好的夥伴，也可能成為強大的敵人。",
+                    slimeLink: "瀏覽勇者鬥惡龍官方網站",
+                    slimeEnd: "，探索整個系列。",
                     ayaTitle: "上戶彩",
                     ayaIntro: "上戶彩是我很欣賞的日本藝人，她的作品和螢幕魅力令人印象深刻。更多照片可瀏覽我的",
                     tumblr: "Tumblr",
@@ -364,15 +549,48 @@
                     machineTitle: "機器學習真有趣！",
                     machineIntro: "機器學習結合程式設計、數據與解難能力，從中找出模式並作出實用預測。想認識這個領域，可以從 Andrew Ng 的",
                     machineCourse: "Coursera 機器學習課程",
-                    machineEnd: "開始。這張插圖展示了這個有趣領域中的一些概念。",
+                    machineMiddle: "開始，並使用 ",
+                    machineLibrary: "scikit-learn",
+                    machineEnd: "學習實用的 Python 範例與工具。",
                     geologyTitle: "地質學探索地球",
-                    geologyText: "地質學讓我們了解地球如何不斷形成與變化。從岩石循環到地震和火山，它連結了腳下的地質力量與周遭景觀，還有許多值得探索的事物。",
+                    geologyIntro: "地質學讓我們了解地球如何不斷形成與變化。岩石循環、板塊構造、地震、火山、化石與侵蝕，連結了腳下的地質過程與我們每天看到的自然景觀。",
+                    geologyLink: "瀏覽美國地質調查局的地質資源",
+                    geologyEnd: "，查看地圖、資料與科學資訊。",
+                    iaidoTitle: "居合道",
+                    iaidoIntro: "我是香港志學會的會員，修習日本傳統居合道，包括拔刀、斬擊、收刀與細緻的禮法動作。我定期參加訓練，也參與本會的交流活動。",
+                    iaidoLink: "瀏覽香港志學會網站",
+                    iaidoEnd: "，了解更多本會資料。",
+                    devfestTitle: "Google 開發者社群",
+                    devfestIntro: "我參加了 DevFest 2026，這是由社群主辦、面向開發者與科技愛好者的技術活動。我透過實用講座、工作坊和 Google 技術演示學習新知識，也與本地開發者交流。",
+                    devfestLink: "瀏覽 DevFest",
+                    devfestEnd: "。",
                     contactTitle: "聯絡我",
                     contactText: "有任何問題，或想打聲招呼？歡迎透過下方電郵連結留言。",
                     home: "首頁",
                     copyright: "版權所有 © moonbury castle 2016。保留所有權利。"
                 }
             };
+
+            function shuffleContentSections() {
+                var container = document.getElementById("content-sections");
+                if (!container) {
+                    return;
+                }
+
+                var sections = Array.prototype.slice.call(container.querySelectorAll("[data-random-section]"));
+                for (var i = sections.length - 1; i > 0; i -= 1) {
+                    var randomIndex = Math.floor(Math.random() * (i + 1));
+                    var temporary = sections[i];
+                    sections[i] = sections[randomIndex];
+                    sections[randomIndex] = temporary;
+                }
+
+                sections.forEach(function (section, index) {
+                    section.classList.remove("content-section-a", "content-section-b");
+                    section.classList.add(index % 2 === 0 ? "content-section-a" : "content-section-b");
+                    container.appendChild(section);
+                });
+            }
 
             function applyTheme(theme) {
                 var isDark = theme === "dark";
@@ -402,6 +620,7 @@
                 applyTheme(root.getAttribute("data-theme") || "light");
             }
 
+            shuffleContentSections();
             applyTheme(root.getAttribute("data-theme") || "light");
             var savedLanguage = localStorage.getItem("language");
             applyLanguage(translations[savedLanguage] ? savedLanguage : "en");
