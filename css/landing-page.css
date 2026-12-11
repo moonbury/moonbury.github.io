@@ -222,6 +222,10 @@ h6 {
         display: block;
     }
 
+    .content-title {
+        min-height: 0;
+    }
+
     .content-section-a .img-responsive,
     .content-section-b .img-responsive {
         margin-bottom: 24px;
@@ -254,6 +258,20 @@ h6 {
     height: 4px;
     background-color: #337ab7;
     content: "";
+}
+
+.content-title {
+    min-height: 75px;
+    display: flex;
+    align-items: flex-end;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+@media(max-width:767px) {
+    .content-title {
+        min-height: 0;
+    }
 }
 
 .banner {
